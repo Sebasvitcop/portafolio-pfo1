@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Portafolio Personal</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <!-- Google Fonts: DM Sans (body) + Syne (display) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- =============================================
+       HEADER: Nombre / logo del sitio
+       Mejora futura: convertir en sticky con JS
+  ============================================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">Mi<span class="accent">.</span>portfolio</a>
+      <button class="nav-toggle" aria-label="Abrir menú" id="navToggle">☰</button>
+    </div>
+  </header>
+
+  <!-- =============================================
+       NAV: Barra de navegación principal
+       Mejora futura: agregar active state con JS
+       según sección visible (IntersectionObserver)
+  ============================================= -->
+  <nav class="main-nav" id="mainNav">
+    <ul class="nav-list container">
+      <li><a href="#sobre-mi" class="nav-link">Sobre mí</a></li>
+      <li><a href="#tarjetas" class="nav-link">Proyectos</a></li>
+      <li><a href="#habilidades" class="nav-link">Habilidades</a></li>
+      <li><a href="#contacto" class="nav-link">Contacto</a></li>
+      <li><a href="#peliculas" class="nav-link">Películas</a></li>
+    </ul>
+  </nav>
+
+  <!-- =============================================
+       MAIN: Contenido principal de la página
+  ============================================= -->
+  <main>
+
+    <!-- Presentación personal -->
+    <section id="sobre-mi" class="section section--hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <span class="tag">Desarrollador Web</span>
+          <h1 class="hero-title">Hola, soy <br /><span class="accent">Sebastián Vitcop</span></h1>
+          <p class="hero-desc">
+            Estudiante de la Tecnicatura en Desarrollo web IFTS. Apasionado por construir
+            interfaces limpias y experiencias digitales que resuelvan
+            problemas reales. Me gusta crear experiencias y productos novedosos para las necesidades del usuario.
+          </p>
+          <a href="#contacto" class="btn btn--primary">Hablemos</a>
+        </div>
+        <div class="hero-image-wrap">
+          <!-- Mejora futura: reemplazar con foto real -->
+          <img
+            src="img/foto-avatar.jpg"
+            alt="Avatar ilustrativo del desarrollador"
+            class="hero-img"
+            onerror="this.src='https://placehold.co/320x320/1a1a2e/e94560?text=Dev'"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+         TARJETAS: Proyectos destacados
+         Layout con CSS Grid (responsivo)
+         Mejora futura: cargar proyectos desde API/BD
+    ============================================= -->
+    <section id="tarjetas" class="section">
+      <div class="container">
+        <h2 class="section-title">Proyectos</h2>
+        <p class="section-subtitle">Algunos trabajos que me representan</p>
+        <div class="cards-grid">
+
+          <article class="card">
+            <img
+              src="img/proyecto1.png"
+              alt="Captura del proyecto Todo App"
+              class="card-img"
+              onerror="this.src='https://placehold.co/400x220/16213e/e94560?text=Proyecto+1'"
+            />
+            <div class="card-body">
+              <span class="card-tag">HTML · CSS</span>
+              <h3 class="card-title">Todo App</h3>
+              <p class="card-text">Lista de tareas minimalista con almacenamiento local. Primer proyecto fullmente responsivo.</p>
+              <a href="#" class="btn btn--outline">Ver proyecto</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img
+              src="img/proyecto2.png"
+              alt="Captura del proyecto Landing Page"
+              class="card-img"
+              onerror="this.src='https://placehold.co/400x220/16213e/e94560?text=Proyecto+2'"
+            />
+            <div class="card-body">
+              <span class="card-tag">HTML · CSS · JS</span>
+              <h3 class="card-title">Landing Page</h3>
+              <p class="card-text">Página de aterrizaje para un producto ficticio. Animaciones CSS y formulario funcional.</p>
+              <a href="#" class="btn btn--outline">Ver proyecto</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img
+              src="img/proyecto3.png"
+              alt="Captura del proyecto API de clima"
+              class="card-img"
+              onerror="this.src='https://placehold.co/400x220/16213e/e94560?text=Proyecto+3'"
+            />
+            <div class="card-body">
+              <span class="card-tag">JS · Fetch API</span>
+              <h3 class="card-title">App del Clima</h3>
+              <p class="card-text">Consumo de API pública para mostrar el clima en tiempo real según la ciudad ingresada.</p>
+              <a href="#" class="btn btn--outline">Ver proyecto</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Listado de habilidades -->
+    <section id="habilidades" class="section section--alt">
+      <div class="container">
+        <h2 class="section-title">Habilidades</h2>
+        <p class="section-subtitle">Tecnologías y áreas de interés</p>
+        <div class="skills-layout">
+
+          <div class="skills-group">
+            <h3 class="skills-group-title">🛠 Domino</h3>
+            <ul class="skills-list">
+              <li class="skill-item"><span class="skill-dot"></span>HTML5</li>
+              <li class="skill-item"><span class="skill-dot"></span>CSS3 / Flexbox / Grid</li>
+              <li class="skill-item"><span class="skill-dot"></span>Git &amp; GitHub</li>
+              <li class="skill-item"><span class="skill-dot"></span>JavaScript básico</li>
+            </ul>
+          </div>
+
+          <div class="skills-group">
+            <h3 class="skills-group-title">📚 Aprendiendo</h3>
+            <ul class="skills-list">
+              <li class="skill-item"><span class="skill-dot skill-dot--learn"></span>React</li>
+              <li class="skill-item"><span class="skill-dot skill-dot--learn"></span>Node.js</li>
+              <li class="skill-item"><span class="skill-dot skill-dot--learn"></span>SQL / PostgreSQL</li>
+              <li class="skill-item"><span class="skill-dot skill-dot--learn"></span>TypeScript</li>
+            </ul>
+          </div>
+
+          <div class="skills-group">
+            <h3 class="skills-group-title">🎯 Hobbies</h3>
+            <ul class="skills-list">
+              <li class="skill-item"><span class="skill-dot skill-dot--hobby"></span>Paddel</li>
+              <li class="skill-item"><span class="skill-dot skill-dot--hobby"></span>Cine</li>
+              <li class="skill-item"><span class="skill-dot skill-dot--hobby"></span>Cocina</li>
+              <li class="skill-item"><span class="skill-dot skill-dot--hobby"></span>Lectura</li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- Tabla de tecnologías — Mejora futura: generar dinámicamente desde BD -->
+        <table class="skills-table">
+          <thead>
+            <tr>
+              <th>Tecnología</th>
+              <th>Nivel</th>
+              <th>Uso</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>HTML5</td><td>Intermedio</td><td>Estructura semántica</td></tr>
+            <tr><td>CSS3</td><td>Intermedio</td><td>Estilos y layout</td></tr>
+            <tr><td>JavaScript</td><td>Básico</td><td>Interactividad</td></tr>
+            <tr><td>Git</td><td>Básico</td><td>Control de versiones</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- =============================================
+         CONTACTO: Formulario básico
+         Mejora futura: conectar con backend (Node/Express)
+         o servicio como EmailJS / Formspree
+    ============================================= -->
+    <section id="contacto" class="section">
+      <div class="container">
+        <h2 class="section-title">Contacto</h2>
+        <p class="section-subtitle">¿Tenés un proyecto en mente? Escribime</p>
+        <form class="contact-form" id="contactForm" action="#" method="post" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nombre">Nombre</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Juan" required />
+            </div>
+            <div class="form-group">
+              <label for="apellido">Apellido</label>
+              <input type="text" id="apellido" name="apellido" placeholder="Pérez" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="juan@mail.com" required />
+            </div>
+            <div class="form-group">
+              <label for="telefono">Teléfono</label>
+              <input type="tel" id="telefono" name="telefono" placeholder="+54 11 1234-5678" />
+            </div>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Enviar mensaje</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Películas favoritas 
+    Mejora futura: reemplazar esta seccion por algo más personalizado enfocado en mi porftafolio personal y mis proyectos 
+    -->
+    <section id="peliculas" class="section section--alt">
+      <div class="container">
+        <h2 class="section-title">Mis 3 Películas Favoritas</h2>
+        <p class="section-subtitle">:)</p>
+        <div class="movies-grid">
+
+          <article class="movie-card">
+            <img
+              src="img/pelicula1.jpg"
+              alt="Póster de Interestelar"
+              class="movie-img"
+              onerror="this.src='https://placehold.co/300x420/0f3460/e94560?text=Interestelar'"
+            />
+            <div class="movie-info">
+              <h3 class="movie-title">Interestelar</h3>
+              <span class="movie-year">2014 · Christopher Nolan</span>
+              <p class="movie-desc">Una obra maestra que mezcla ciencia dura con emoción pura. La escena del agujero negro me dejó sin palabras.</p>
+            </div>
+          </article>
+
+          <article class="movie-card">
+            <img
+              src="img/pelicula2.jpg"
+              alt="Póster de El Señor de los Anillos"
+              class="movie-img"
+              onerror="this.src='https://placehold.co/300x420/0f3460/e94560?text=LOTR'"
+            />
+            <div class="movie-info">
+              <h3 class="movie-title">El Señor de los Anillos</h3>
+              <span class="movie-year">2001–2003 · Peter Jackson</span>
+              <p class="movie-desc">La trilogía más épica del cine. Worldbuilding, efectos visuales y banda sonora insuperables.</p>
+            </div>
+          </article>
+
+          <article class="movie-card">
+            <img
+              src="img/pelicula3.jpg"
+              alt="Póster de Parasite"
+              class="movie-img"
+              onerror="this.src='https://placehold.co/300x420/0f3460/e94560?text=Parasite'"
+            />
+            <div class="movie-info">
+              <h3 class="movie-title">Parasite</h3>
+              <span class="movie-year">2019 · Bong Joon-ho</span>
+              <p class="movie-desc">Un thriller social perfecto. Cada reencuadre tiene significado. El cine coreano en su punto más alto.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =============================================
+       FOOTER: Pie de página con redes sociales
+       Mejora futura: agregar mapa del sitio dinámico
+  ============================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2025 Sebastián Vitcop · Hecho con HTML &amp; CSS</p>
+      <ul class="footer-links">
+        <li><a href="https://github.com/Sebasvitcop/portafolio-pfo1.git" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="mailto:sebass.9797@gmail.com">Email</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Script mínimo: toggle del menú móvil -->
+  <!-- Mejora futura: mover a /js/main.js cuando se agregue JS más complejo -->
+  <script>
+    document.getElementById('navToggle').addEventListener('click', function () {
+      document.getElementById('mainNav').classList.toggle('nav--open');
+    });
+  </script>
+
+</body>
+</html>
