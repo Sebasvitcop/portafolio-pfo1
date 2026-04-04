@@ -1,10 +1,12 @@
 # 🧑‍💻 Portafolio Personal — PFO1
 
 Trabajo Práctico N°1 de la materia **Desarrollo Web** (IFTS N°29).  
-Landing page de portafolio personal construida con HTML5 y CSS3 puro.  
+Landing page de portafolio personal construida con HTML5 y CSS3. Es un proyecto enfocado en mostrar mi trabajo futuro y poder vender mis servicios profesionalmente. 
 El proyecto está pensado para escalar: la estructura está preparada para sumar JavaScript, un backend y una base de datos en etapas futuras.
 
-🔗 **URL publicada:** `https://TU-USUARIO.vercel.app` ← reemplazar al publicar
+🔗 **URL publicada VERCEL:** `https://portafolio-pfo1.vercel.app/` 
+
+🔗 URL GITHUB PAGES: https://sebasvitcop.github.io/portafolio-pfo1/
 
 ---
 
@@ -14,7 +16,7 @@ El proyecto está pensado para escalar: la estructura está preparada para sumar
 
 - [x] Archivo `index.html` ubicado en la raíz.
 - [x] Carpeta `css` que contenga el archivo `styles.css`.
-- [ ] (Opcional) Carpeta `img` para recursos gráficos.
+- [x] (Opcional) Carpeta `img` para recursos gráficos.
 - [x] Archivo `README.md` creado, que incluye una breve descripción del TP y este checklist.
 
 ### Repositorio y Publicación
@@ -29,7 +31,7 @@ El proyecto está pensado para escalar: la estructura está preparada para sumar
 - [x] Enlace a Google Fonts incluido en la sección `<head>` del HTML.
 - [x] La tipografía importada se aplica en el sitio.
 - [x] **¿Por qué elegí esas fuentes?**  
-  Elegí **Syne** para los títulos por su personalidad geométrica y moderna, ideal para un portafolio de desarrollador. **DM Sans** como tipografía de cuerpo porque es legible, neutral y profesional en pantallas de distintos tamaños.
+  Elegí **Syne** para los títulos por su estilo claro y limpio. **DM Sans** como tipografía de cuerpo porque es legible, neutral y profesional en pantallas de distintos tamaños.
 
 ### HTML
 
@@ -46,9 +48,9 @@ El proyecto está pensado para escalar: la estructura está preparada para sumar
 - [x] `<section id="tarjetas">` con 3 tarjetas, cada una con imagen y texto, organizadas con **CSS Grid**.
 - [x] `<section id="habilidades">` con listado y tabla de tecnologías.
 - [x] `<section id="contacto">` con formulario: Nombre, Apellido, Email, Teléfono y botón de submit.
-- [x] `<section id="peliculas">` con 3 películas, imagen y descripción cada una.
+- [x] `<section id="peliculas">` con 3 películas, imagen y descripción cada una. (proximamente esto será otra sección orientada a mi trabajo y skills)
 - [x] `<footer>` con enlaces a redes sociales.
-- [x] Se insertaron **al menos 4 comentarios** explicativos en el HTML (hay 8 en total).
+- [x] Se insertaron comentarios explicativos en el HTML (hay 8 en total).
 
 ### CSS
 
