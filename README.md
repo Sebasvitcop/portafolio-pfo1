@@ -87,13 +87,13 @@ El proyecto está pensado para escalar: la estructura está preparada para sumar
 ## Estructura del proyecto
 
 ```
-portfolio/
+portafolio-pfo1/
 ├── index.html
 ├── README.md
 ├── css/
 │   └── styles.css
-└── img/          ← agregar imágenes propias aquí
-    ├── avatar.png
+└── img/
+    ├── foto-avatar.jpg     
     ├── proyecto1.png
     ├── proyecto2.png
     ├── proyecto3.png
